@@ -1,8 +1,10 @@
 To Do
 MVP: Minimum Viable Product
 
-nows:
+bugs:
++pagination complaints (or something), fix by using order by
 
+nows:
 +easy start script
 
 +implement free api keys like google
